@@ -129,3 +129,12 @@ h2{font-size:clamp(2.55rem,4.25vw,4.05rem)}
 @media(prefers-reduced-motion:reduce){
   .education-list article::before,.skills-grid article::before{transition:none}
 }
+
+#skills {
+  scroll-margin-top: 0;
+  padding-top: 1.5rem;
+}
+
+#skills .skills-grid {
+  margin-top: 1.5rem;
+}
