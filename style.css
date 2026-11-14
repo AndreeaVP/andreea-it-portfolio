@@ -132,5 +132,5 @@ h2{font-size:clamp(2.55rem,4.25vw,4.05rem)}
 
 .section[id]:target {
   scroll-margin-top: 0;
-  padding-top: 1rem;
+  padding-top: 1.5rem;
 }
