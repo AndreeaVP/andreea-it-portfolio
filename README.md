@@ -12,6 +12,30 @@ I’m an Interim IT Technician at Amazon LBA4 in Doncaster. I support colleagues
 
 I also have an HND in Digital Technologies, specialising in Cyber Security, and previously volunteered as an IT Technician at Global Banking School, where I supported students and staff.
 
+## Technical Skills
+
+* IT support and end-user troubleshooting
+* Windows Server and user administration
+* Active Directory concepts and permission management
+* Networking, DHCP, DNS, routers and switches
+* Cisco Packet Tracer
+* AWS cloud services and IAM
+* Cybersecurity and applied cryptography
+* HTML, CSS and JavaScript
+* Python fundamentals
+* Power BI and data visualisation
+* Internet of Things concepts
+* Git, GitHub and Visual Studio Code
+
+## Qualifications and Continued Learning
+
+- **CompTIA A+ Certification** — CompTIA · Dec 2026
+- **IT Computer Support Specialist Programme** — Correlation One · Completed with Honors · Dec 2026
+- **HND in Digital Technologies (Cyber Security)** — Global Banking School · Merit
+- **Web Development Diploma**
+
+I’m continuing to build my hands-on IT support experience and would like to develop my skills in cyber security and cloud computing over time.
+
 ## Featured Projects
 
 ### Windows Server Administration
@@ -41,30 +65,6 @@ Cleaned, transformed and modelled data before developing interactive dashboards 
 ### Groupomania Social Network
 
 Contributed to a full-stack social-network project during my Web Development Diploma, applying front-end and back-end development concepts.
-
-## Technical Skills
-
-* IT support and end-user troubleshooting
-* Windows Server and user administration
-* Active Directory concepts and permission management
-* Networking, DHCP, DNS, routers and switches
-* Cisco Packet Tracer
-* AWS cloud services and IAM
-* Cybersecurity and applied cryptography
-* HTML, CSS and JavaScript
-* Python fundamentals
-* Power BI and data visualisation
-* Internet of Things concepts
-* Git, GitHub and Visual Studio Code
-
-## Qualifications and Continued Learning
-
-- **CompTIA A+ Certification** — CompTIA · Dec 2026
-- **IT Computer Support Specialist Programme** — Correlation One · Completed with Honors · Dec 2026
-- **HND in Digital Technologies (Cyber Security)** — Global Banking School · Merit
-- **Web Development Diploma**
-
-I’m continuing to build my hands-on IT support experience and would like to develop my skills in cyber security and cloud computing over time.
 
 ## Connect With Me
 
