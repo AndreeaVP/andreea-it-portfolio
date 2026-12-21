@@ -8,9 +8,9 @@ A practical portfolio showcasing my experience across IT support, Windows admini
 
 ## About Me
 
-I am an aspiring IT Support professional based in Doncaster, with a broad technical foundation developed through my HND in Digital Technologies, IT volunteering and practical academic projects.
+I’m an Interim IT Technician at Amazon LBA4 in Doncaster. I support colleagues with day-to-day technical issues, manage ServiceNow tickets, and set up and troubleshoot laptops, thin clients, printers and handheld scanners.
 
-My experience includes end-user support, troubleshooting, Windows Server administration, user and permission management, network design, cloud security and data analysis. I am currently developing my knowledge further through CompTIA A+ preparation.
+I also have an HND in Digital Technologies, specialising in Cyber Security, and previously volunteered as an IT Technician at Global Banking School, where I supported students and staff.
 
 ## Featured Projects
 
@@ -57,9 +57,14 @@ Contributed to a full-stack social-network project during my Web Development Dip
 * Internet of Things concepts
 * Git, GitHub and Visual Studio Code
 
-## Current Development
+## Qualifications and Continued Learning
 
-I am currently strengthening my practical IT support knowledge and preparing for the CompTIA A+ certification, with the goal of securing an entry-level IT Support, Help Desk or Service Desk position.
+- **CompTIA A+ Certification** — CompTIA · Dec 2026
+- **IT Computer Support Specialist Programme** — Correlation One · Completed with Honors · Dec 2026
+- **HND in Digital Technologies (Cyber Security)** — Global Banking School · Merit
+- **Web Development Diploma**
+
+I’m continuing to build my hands-on IT support experience and would like to develop my skills in cyber security and cloud computing over time.
 
 ## Connect With Me
 
